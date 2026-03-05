@@ -22,9 +22,9 @@ const canciones = [
   },
   {
     titulo: 'Millionaire',
-    artista: 'Kevin Kaarl',
-    descripcion: 'Contigo me siento el más afortunado',
-    youtubeUrl: 'https://www.youtube.com/watch?v=3Uo0JtP0M5k',
+    artista: 'Chris Stapleton',
+    descripcion: 'Nuestra cansion',
+    youtubeUrl: 'https://www.youtube.com/watch?v=MPoN-FNB2V8',
   },
 ];
 
