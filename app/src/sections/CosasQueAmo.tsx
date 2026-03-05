@@ -14,13 +14,13 @@ const cosasQueAmo = [
   },
   {
     icono: Shield,
-    texto: 'Amo lo fuerte que eres',
-    descripcion: 'Admiro tu fortaleza y cómo enfrentas cada desafío con valentía.',
+    texto: 'Amo tus lunarcitos',
+    descripcion: 'Amo cada lunar que tienes en tu hermoso cuerpo en especial el que tienes en tu hermosos labios.',
   },
   {
     icono: Sparkles,
     texto: 'Amo que estés en mi vida',
-    descripcion: 'Cada día contigo es un regalo que nunca dejaré de agradecer.',
+    descripcion: 'Cada día contigo es un regalo que nunca dejaré de agradecer🫂❤️‍🩹.',
   },
 ];
 
